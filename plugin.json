@@ -1,0 +1,6 @@
+{
+   "name": "test-plugin",
+   "description": "A test plugin for CCA",
+   "skills": "skills/",
+   "agents": "agents/"
+ }
